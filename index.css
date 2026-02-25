@@ -88,8 +88,8 @@ body{
 
 /* Profile Picture Styling */
 .profile-pic {
-    width: 230px;
-    height: 230px;
+    width: 260px;
+    height: 260px;
     border-radius: 50%;
     object-fit: cover;
     border: 6px solid #2c3e50;
