@@ -1,0 +1,158 @@
+/* NAVBAR */
+body{
+    margin: 0;
+    padding: 0;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: url("https://bobyfrancisandpradeep.com/wp-content/themes/Accountant/images/about-head.jpg");
+    background-size: cover;        
+    background-position: center;  
+    background-repeat: no-repeat; 
+    padding: 15px 40px;
+     position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    backdrop-filter: blur(10px);
+    
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+.logo_port {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #1abc9c;
+}
+
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 30px;
+    background: linear-gradient(135deg, #f9fafb, #eef2f7);
+    position: relative;
+    overflow: hidden;
+    animation: fadeInHero 1.2s ease-in-out;
+}
+
+/* Soft floating background glow */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(44, 62, 80, 0.08), transparent 70%);
+    top: -80px;
+    left: -80px;
+    z-index: 0;
+}
+
+.hero > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Profile Picture Styling */
+.profile-pic {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #2c3e50;
+    margin-bottom: 30px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    animation: floatImage 3s ease-in-out infinite;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+/* Hover Effect */
+.profile-pic:hover {
+    transform: scale(1.08);
+    box-shadow: 0 20px 45px rgba(44, 62, 80, 0.35);
+}
+
+/* Fade-in animation */
+@keyframes fadeInHero {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Floating animation */
+@keyframes floatImage {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.hero h1 {
+    margin: 10px 0;
+    font-size: 28px;
+    color: #2c3e50;
+}
+
+
+.hero p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+
+.hero-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1abc9c;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #16a085;
+}
+

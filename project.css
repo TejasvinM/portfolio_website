@@ -1,0 +1,176 @@
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.projects {
+  padding: 60px 8%;
+}
+
+.section-title {
+  color: #3c4d5d;
+  font-size: 32px;
+  margin-bottom: 40px;
+}/* PROJECT CONTAINER */
+.project-container {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px 60px;
+}
+
+/* PROJECT CARD */
+.project-card {
+  background: linear-gradient(145deg, #364654, #2e3d4b);
+  border-radius: 18px;
+  overflow: hidden;
+  width: 340px;
+  position: relative;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Hover Lift Effect */
+.project-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* Image Styling */
+.project-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Image Zoom on Hover */
+.project-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Overlay Effect */
+.project-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent 60%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.project-card:hover::after {
+  opacity: 1;
+}
+
+/* PROJECT CONTENT */
+.project-content {
+  padding: 22px;
+}
+
+.project-type {
+  color: #a9c1d8;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.project-content h3 {
+  color: #ffffff;
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+.project-content p {
+  color: #d0dbe6;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .project-container {
+    padding: 20px;
+  }
+
+  .project-card {
+    width: 100%;
+  }
+}
+/* NAVBAR */
+body{
+    margin: 0;
+    padding: 0;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: url("https://bobyfrancisandpradeep.com/wp-content/themes/Accountant/images/about-head.jpg");
+    background-size: cover;        
+    background-position: center;  
+    background-repeat: no-repeat; 
+    padding: 15px 40px;
+     position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    backdrop-filter: blur(10px);
+    
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+.logo_port {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #1abc9c;
+}
+
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1abc9c;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-left: 570px;
+    margin-top: 20px;
+}

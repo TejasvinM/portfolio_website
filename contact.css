@@ -1,0 +1,164 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color:  #f4f4f4;
+}
+
+.contact {
+  padding: 80px 10%;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+
+.contact-left {
+  max-width: 400px;
+}
+
+.logo {
+  font-size: 40px;
+  font-weight: bold;
+  color: #0b3f74;
+  margin-bottom: 30px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.social-icons a {
+  width: 40px;
+  height: 40px;
+  background-color: #3c4d5d;
+  color: #f2f6fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.address {
+  color: #2c3e50;
+  line-height: 1.6;
+}
+
+/* RIGHT SIDE */
+
+.contact-right h3 {
+  color:  #2c3e50;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  color:  #2c3e50;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+/* NAVBAR */
+body{
+    margin: 0;
+    padding: 0;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: url("https://bobyfrancisandpradeep.com/wp-content/themes/Accountant/images/about-head.jpg");
+    background-size: cover;        
+    background-position: center;  
+    background-repeat: no-repeat; 
+    padding: 15px 40px;
+     position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    backdrop-filter: blur(10px);
+    
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+.logo_port {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #1abc9c;
+}
+
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.social-icons a {
+    width: 45px;
+    height: 45px;
+    background-color: #3c4d5d;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    text-decoration: none;
+}
+
+.social-icons a img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+.footer {
+    background-color: #24313d;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 205px;
+}
+
+.footer p {
+    color: #cfd8e3;
+    font-size: 14px;
+    margin: 5px 0;
+}
